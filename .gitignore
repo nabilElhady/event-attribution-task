@@ -1,0 +1,26 @@
+# Create .gitignore file
+@"
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+"@ | Out-File -FilePath .gitignore -Encoding utf8

@@ -1,0 +1,26 @@
+[
+    { 
+      "type": "comment", 
+      "profile_id": "A123", 
+      "text": "Great post!", 
+      "timestamp": "2025-10-12T09:00:00Z" 
+    },
+    { 
+      "type": "message", 
+      "profile_id": "A123", 
+      "text": "Can we discuss your service?", 
+      "timestamp": "2025-10-13T08:00:00Z" 
+    },
+    { 
+      "type": "message", 
+      "profile_id": "B555", 
+      "text": "Thanks for connecting!", 
+      "timestamp": "2025-10-13T10:00:00Z" 
+    },
+    { 
+      "type": "comment", 
+      "profile_id": "A123", 
+      "text": "Totally agree with your point.", 
+      "timestamp": "2025-10-13T06:00:00Z" 
+    }
+  ]
